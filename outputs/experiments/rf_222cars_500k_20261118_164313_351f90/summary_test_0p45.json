@@ -1,0 +1,13 @@
+{
+  "experiment_id": "rf_222cars_500k_20261118_164313_351f90",
+  "evaluation_split": "test",
+  "images": 768,
+  "decision_threshold": 0.45,
+  "metrics": {
+    "dice": 0.9413427173971707,
+    "iou": 0.8899769329649002,
+    "precision": 0.9275075406849108,
+    "recall": 0.9572151999585587,
+    "latency_ms": 411.02031822958907
+  }
+}
